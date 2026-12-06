@@ -20,27 +20,26 @@ To create the solid model from a given drawing and section the solid model.
 2. Go to the Document Settings section and change the units to m, kg.
 3. Set the selected units as the default.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.4.2.-CUT-SECTION-OF-SOLIDS/blob/00486b4c3d0447f0bc1917997aaa21ed2482e8c5/Screenshot%202026-12-06%20192652.png)
 
 ### Step 2: Drawing the Initial Profile
 
 1. Choose the Front View plane and sketch a vertical line of 0.721 m from the origin.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.4.2.-CUT-SECTION-OF-SOLIDS/blob/00486b4c3d0447f0bc1917997aaa21ed2482e8c5/Screenshot%202026-12-06%20192656.png)
 
 2. Continue the profile by drawing a second line of 1.986 m from the endpoint of the first line.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.4.2.-CUT-SECTION-OF-SOLIDS/blob/00486b4c3d0447f0bc1917997aaa21ed2482e8c5/Screenshot%202026-12-06%20192659.png)
 
 ### Step 3: Creating the Circular Profiles
 
 1. At the meeting point of the lines, sketch a circle of 2.113 m radius, parallel to the Y-axis.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.4.2.-CUT-SECTION-OF-SOLIDS/blob/00486b4c3d0447f0bc1917997aaa21ed2482e8c5/Screenshot%202026-12-06%20192702.png)
 
 2. Add a second concentric circle with a radius of 2.261 m.
 
-![image alt]()
 
 ### Step 4: Drawing the Remaining Lines
 
@@ -49,24 +48,21 @@ To create the solid model from a given drawing and section the solid model.
 3. Extend the sketch by adding a vertical line of 0.148 m at the endpoint.
 4. Draw a horizontal line of 0.123 m along the 1.501 m line and connect the required portions with a straight line.
 
-![image alt]()
 
 5. Add the remaining line from the endpoint of the 0.148 m line.
 6. Use the Trim tool to delete all unnecessary sketch segments.
 
-![image alt]()
 
 ### Step 5: Connecting the Circular Profiles
 
 1. Connect the two circles by drawing a line of 0.148 m between them.
 
-![image alt]()
+
 
 ### Step 6: Completing the Sketch
 
 1. Select Finish Sketch once the sketch profile is complete.
 
-![image alt]()
 
 ### Step 7: Creating the Revolved Solid
 
@@ -74,7 +70,6 @@ To create the solid model from a given drawing and section the solid model.
 2. Select the sketch body.
 3. Specify the required revolving plane or axis.
 
-![image alt]()
 
 ### Step 8: Applying Fillet
 
@@ -82,7 +77,7 @@ To create the solid model from a given drawing and section the solid model.
 2. Select both bottom lines.
 3. Set the fillet radius to 0.10 m.
 
-![image alt]()
+
 
 ### Step 9: Creating the Engineering Drawing
 
@@ -97,11 +92,15 @@ To create the solid model from a given drawing and section the solid model.
 
 ### 3D Model
 
-![image alt]()
+![image alt](
+https://github.com/pkpravinkumar231-stack/EX-No.4.2.-CUT-SECTION-OF-SOLIDS/blob/00486b4c3d0447f0bc1917997aaa21ed2482e8c5/Screenshot%202026-12-06%20192725.png
+)
 
-### 2D Engineering Drawing
 
-![image alt]()
+
+![image alt](
+https://github.com/pkpravinkumar231-stack/EX-No.4.2.-CUT-SECTION-OF-SOLIDS/blob/00486b4c3d0447f0bc1917997aaa21ed2482e8c5/Screenshot%202026-12-06%20192730.png
+)
 
 ## RESULT
 
