@@ -1,50 +1,108 @@
-# EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
 
-## AIM: 
-To create the solid model from given drawing and section the solid model
+# Ex.No.-4.2 - Cut Section of Solids
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
+## AIM
+
+To create the solid model from a given drawing and section the solid model.
+
+## REQUIREMENTS
+
+1. Autodesk Fusion 360
 2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16 GB of RAM (Integrated graphics recommend 1 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload.
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+## PROCEDURE
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+### Step 1: Creating a New Design
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+1. Start a new design by opening a New Sketch / New Design Part.
+2. Go to the Document Settings section and change the units to m, kg.
+3. Set the selected units as the default.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+![image alt]()
 
-5.	Use inspect feature to measure the dimensions of sketch.
+### Step 2: Drawing the Initial Profile
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+1. Choose the Front View plane and sketch a vertical line of 0.721 m from the origin.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+![image alt]()
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+2. Continue the profile by drawing a second line of 1.986 m from the endpoint of the first line.
 
-7.Use extrude option to convert 3D model from sketch
+![image alt]()
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+### Step 3: Creating the Circular Profiles
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+1. At the meeting point of the lines, sketch a circle of 2.113 m radius, parallel to the Y-axis.
 
-## INPUT:
+![image alt]()
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+2. Add a second concentric circle with a radius of 2.261 m.
 
-## OUTPUT:
+![image alt]()
 
+### Step 4: Drawing the Remaining Lines
 
-## RESULT:
-Thus, the cut section for solid model is created.
+1. Along the Y-axis, draw a vertical line of 1.501 m.
+2. At its endpoint, draw a horizontal line of 1.366 m.
+3. Extend the sketch by adding a vertical line of 0.148 m at the endpoint.
+4. Draw a horizontal line of 0.123 m along the 1.501 m line and connect the required portions with a straight line.
 
+![image alt]()
 
+5. Add the remaining line from the endpoint of the 0.148 m line.
+6. Use the Trim tool to delete all unnecessary sketch segments.
+
+![image alt]()
+
+### Step 5: Connecting the Circular Profiles
+
+1. Connect the two circles by drawing a line of 0.148 m between them.
+
+![image alt]()
+
+### Step 6: Completing the Sketch
+
+1. Select Finish Sketch once the sketch profile is complete.
+
+![image alt]()
+
+### Step 7: Creating the Revolved Solid
+
+1. Choose Create → Revolve.
+2. Select the sketch body.
+3. Specify the required revolving plane or axis.
+
+![image alt]()
+
+### Step 8: Applying Fillet
+
+1. Apply the Fillet feature from the Modify panel.
+2. Select both bottom lines.
+3. Set the fillet radius to 0.10 m.
+
+![image alt]()
+
+### Step 9: Creating the Engineering Drawing
+
+1. Enter the Drawing workspace.
+2. Create the model drawing according to the ISO Standard.
+
+![image alt]()
+
+3. Complete the drawing using the required drawing views.
+
+## OUTPUT
+
+### 3D Model
+
+![image alt]()
+
+### 2D Engineering Drawing
+
+![image alt]()
+
+## RESULT
+
+Thus the given sketch is drawn and drafted using the Fusion 360 tool.
