@@ -84,8 +84,6 @@ To create the solid model from a given drawing and section the solid model.
 1. Enter the Drawing workspace.
 2. Create the model drawing according to the ISO Standard.
 
-![image alt]()
-
 3. Complete the drawing using the required drawing views.
 
 ## OUTPUT
